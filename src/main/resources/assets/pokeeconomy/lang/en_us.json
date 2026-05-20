@@ -1,0 +1,12 @@
+{
+  "pokeeconomy.help.title": "PokeEconomy Help",
+  "pokeeconomy.help.balance": "/bal - show your balance",
+  "pokeeconomy.help.pay": "/pay <player> <amount> - pay another player",
+  "pokeeconomy.help.shop": "/shop - open the server shop",
+  "pokeeconomy.help.market": "/market - open the player market",
+  "pokeeconomy.help.market_sell": "/market sell <price> - list the item in your main hand",
+  "pokeeconomy.help.market_cancel": "/market cancel <id> - cancel your listing",
+  "pokeeconomy.help.quest": "/quest - open quests",
+  "pokeeconomy.help.keys": "/keys or /keyring - view your keys",
+  "pokeeconomy.help.crate": "/crate - open crates"
+}

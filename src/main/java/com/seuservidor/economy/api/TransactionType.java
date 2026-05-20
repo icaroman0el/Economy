@@ -1,0 +1,24 @@
+package com.seuservidor.economy.api;
+
+public enum TransactionType {
+    ADMIN_GIVE,
+    ADMIN_TAKE,
+    ADMIN_SET,
+    PAY,
+    SHOP_BUY,
+    SHOP_SELL,
+    QUEST_REWARD,
+    CRATE_REWARD,
+    MARKET_FEE,
+    MARKET_BUY,
+    MARKET_SELL,
+    COBBLEMON_REWARD,
+    SERVICE_PAYMENT,
+    POKEMON_SHOW,
+    TELEPORT_REQUEST,
+    POKEMON_MARKET_FEE,
+    POKEMON_MARKET_BUY,
+    POKEMON_MARKET_SELL,
+    RAID_REWARD,
+    RANDOM_TELEPORT
+}

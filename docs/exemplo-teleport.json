@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "requestExpirySeconds": 60,
+  "cooldownSeconds": 10,
+  "price": 0,
+  "allowCrossDimension": true
+}

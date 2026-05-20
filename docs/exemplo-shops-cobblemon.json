@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "maxTransactionQuantity": 64,
+  "entries": [
+    { "id": "poke_ball", "itemId": "cobblemon:poke_ball", "buyPrice": 80, "sellPrice": 25 },
+    { "id": "great_ball", "itemId": "cobblemon:great_ball", "buyPrice": 180, "sellPrice": 60 },
+    { "id": "ultra_ball", "itemId": "cobblemon:ultra_ball", "buyPrice": 360, "sellPrice": 120 },
+    { "id": "potion", "itemId": "cobblemon:potion", "buyPrice": 60, "sellPrice": 18 },
+    { "id": "super_potion", "itemId": "cobblemon:super_potion", "buyPrice": 140, "sellPrice": 45 },
+    { "id": "oran_berry", "itemId": "cobblemon:oran_berry", "buyPrice": 20, "sellPrice": 6 },
+    { "id": "sitrus_berry", "itemId": "cobblemon:sitrus_berry", "buyPrice": 35, "sellPrice": 10 },
+    { "id": "red_apricorn", "itemId": "cobblemon:red_apricorn", "buyPrice": 12, "sellPrice": 3 },
+    { "id": "blue_apricorn", "itemId": "cobblemon:blue_apricorn", "buyPrice": 12, "sellPrice": 3 },
+    { "id": "fire_stone", "itemId": "cobblemon:fire_stone", "buyPrice": 600, "sellPrice": 180 },
+    { "id": "water_stone", "itemId": "cobblemon:water_stone", "buyPrice": 600, "sellPrice": 180 },
+    { "id": "leftovers", "itemId": "cobblemon:leftovers", "buyPrice": 1200, "sellPrice": 300 }
+  ]
+}

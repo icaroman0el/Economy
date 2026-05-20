@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "maxListingsPerPlayer": 3,
+  "listingFee": 0,
+  "maxListingPrice": 1000000
+}

@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "price": 0,
+  "cooldownSeconds": 10,
+  "audience": "nearby",
+  "nearbyRadius": 48.0,
+  "fields": {
+    "species": true,
+    "level": true,
+    "shiny": true,
+    "nature": true,
+    "ability": true,
+    "gender": true,
+    "form": true,
+    "ivs": false,
+    "evs": false,
+    "size": true,
+    "caughtBall": true
+  }
+}

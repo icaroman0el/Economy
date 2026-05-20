@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "quests": [
+    {
+      "id": "daily_capture_5",
+      "title": "Capture 5 Pokemon",
+      "period": "daily",
+      "objectiveType": "COBBLEMON_CAPTURE",
+      "target": "*",
+      "goal": 5,
+      "reward": { "coins": 75, "itemId": "cobblemon:poke_ball", "itemCount": 3 }
+    },
+    {
+      "id": "daily_win_wild_10",
+      "title": "Venca 10 Pokemon selvagens",
+      "period": "daily",
+      "objectiveType": "COBBLEMON_WILD_BATTLE_WIN",
+      "target": "*",
+      "goal": 10,
+      "reward": { "coins": 100, "itemId": "cobblemon:potion", "itemCount": 2 }
+    },
+    {
+      "id": "weekly_evolve_3",
+      "title": "Evolua 3 Pokemon",
+      "period": "weekly",
+      "objectiveType": "COBBLEMON_EVOLVE",
+      "target": "*",
+      "goal": 3,
+      "reward": { "coins": 300, "itemId": "cobblemon:great_ball", "itemCount": 5 }
+    }
+  ]
+}

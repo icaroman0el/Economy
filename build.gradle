@@ -1,0 +1,72 @@
+plugins {
+    id 'fabric-loom' version '1.16-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    compileOnly "org.jetbrains.kotlin:kotlin-stdlib:${project.kotlin_version}"
+    modLocalRuntime "net.fabricmc:fabric-language-kotlin:${project.kotlin_loader_version}"
+
+    def localCobblemonRemapped = file(".deps/Cobblemon-fabric-${project.cobblemon_version}+${project.minecraft_version}-yarn.jar")
+    if (localCobblemonRemapped.exists()) {
+        compileOnly files(localCobblemonRemapped)
+    } else {
+        modCompileOnly("com.cobblemon:mod:${project.cobblemon_version}+${project.minecraft_version}") {
+            transitive = false
+        }
+    }
+
+    def localCobblemon = file(".deps/Cobblemon-fabric-${project.cobblemon_version}+${project.minecraft_version}.jar")
+    def withCobblemonRuntime = providers.gradleProperty("withCobblemonRuntime").orElse("false").get().toBoolean()
+    if (withCobblemonRuntime && localCobblemon.exists()) {
+        modLocalRuntime files(localCobblemon)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://artefacts.cobblemon.com/releases/"
+    }
+    maven {
+        url = "https://api.modrinth.com/maven/"
+    }
+}
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}
+
+publishing {
+    publications {
+        create("mavenJava", MavenPublication) {
+            artifactId = project.archives_base_name
+            from components.java
+        }
+    }
+}

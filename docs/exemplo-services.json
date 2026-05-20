@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "healParty": {
+    "enabled": true,
+    "price": 50,
+    "iconItemId": "cobblemon:potion",
+    "title": "Curar time"
+  },
+  "viewIvs": {
+    "enabled": true,
+    "price": 25,
+    "iconItemId": "minecraft:spyglass",
+    "title": "Visualizar IVs"
+  },
+  "viewEvs": {
+    "enabled": true,
+    "price": 25,
+    "iconItemId": "minecraft:compass",
+    "title": "Visualizar EVs"
+  }
+}

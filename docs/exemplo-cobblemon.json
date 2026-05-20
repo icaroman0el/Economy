@@ -1,0 +1,70 @@
+{
+  "enabled": true,
+  "notifyRewards": true,
+  "updateQuestProgress": true,
+  "events": {
+    "capture": {
+      "enabled": true,
+      "coins": 10,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_CAPTURE",
+      "questTarget": "$species",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.capture"
+    },
+    "shinyCapture": {
+      "enabled": true,
+      "coins": 100,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_CAPTURE_SHINY",
+      "questTarget": "$species",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.shiny_capture"
+    },
+    "wildBattleVictory": {
+      "enabled": true,
+      "coins": 3,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_WILD_BATTLE_WIN",
+      "questTarget": "*",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.wild_battle"
+    },
+    "evolution": {
+      "enabled": true,
+      "coins": 50,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_EVOLVE",
+      "questTarget": "$species",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.evolution"
+    },
+    "pokedexProgress": {
+      "enabled": true,
+      "coins": 25,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_POKEDEX_PROGRESS",
+      "questTarget": "*",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.pokedex"
+    },
+    "berryHarvest": {
+      "enabled": true,
+      "coins": 1,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_BERRY_HARVEST",
+      "questTarget": "$berry",
+      "questProgress": 0,
+      "reasonMessageKey": "cobblemon.reason.berry"
+    },
+    "apricornHarvest": {
+      "enabled": true,
+      "coins": 1,
+      "updateQuestProgress": true,
+      "questObjectiveType": "COBBLEMON_APRICORN_HARVEST",
+      "questTarget": "$apricorn",
+      "questProgress": 1,
+      "reasonMessageKey": "cobblemon.reason.apricorn"
+    }
+  }
+}
